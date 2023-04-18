@@ -4,16 +4,20 @@ oder auch für andere Zwecke.
 
 ## GUI Erstellen:
 ``` 
+   //GUI erstellen
    GuiBuilder gui = new GuiBuilder(27, "Test");
 ```
 
 Bei dem erstellen der GUI wird als erstes nach einer Größe gefragt (3*9 = 27).
 Das zweite Argument ist der Name der GUI der oben rechts angezeigt wird.
+Das heißt ``GuiBuilder [name der gui] = new GuiBuilder([Größe der GUI], [Titel der Gui]);``
 
 ## Items hinzufügen:
 ```
+   //GUI erstellen
    GuiBuilder gui = new GuiBuilder(27, "Test");
 
+   //Item Hinzufügen
    gui.setItem(0, new ItemBuilder(Material.ACACIA_BOAT).build());
 ```
 
