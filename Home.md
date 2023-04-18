@@ -21,4 +21,18 @@ Die setItem funktion ist so aufgebaut, dass man als erstes den Slot des Items an
 und dann das Item an sich (In diesem Fall habe ich den Itembuilder genutzt der auch in dieser Api mit inbegriffen ist.
 Itemstacks sind auch möglich).
 
-## 
+## GUI Für einen Spieler öffnen
+
+```
+   //GUI erstellen
+   GuiBuilder gui = new GuiBuilder(27, "Test");
+
+   //Item Hinzufügen
+   gui.setItem(0, new ItemBuilder(Material.ACACIA_BOAT).build());
+
+   //GUI öffnen
+   gui.openGui(player);
+```
+
+In der ``openGui()`` methode wird nur der Spieler für das öffnen der Gui
+verlanngt.
