@@ -9,7 +9,7 @@ oder auch für andere Zwecke.
 ```
 
 Bei dem erstellen der GUI wird als erstes nach einer Größe gefragt (3*9 = 27).
-Das zweite Argument ist der Name der GUI der oben rechts angezeigt wird.
+Das zweite Argument ist der Name der GUI der oben rechts angezeigt wird. \n
 Das heißt ``GuiBuilder [name der gui] = new GuiBuilder([Größe der GUI], [Titel der Gui]);``
 
 ## Items hinzufügen:
