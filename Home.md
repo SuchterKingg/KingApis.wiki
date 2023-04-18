@@ -40,3 +40,9 @@ Itemstacks sind auch möglich).
 
 In der ``openGui()`` methode wird nur der Spieler für das öffnen der Gui
 verlanngt.
+
+## ScoreBoardBuilder
+
+# ScoreBoard erstellen:
+
+
